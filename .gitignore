@@ -1,0 +1,13 @@
+*.pem
+*.key
+*.ppk
+.env
+.env.*
+*token*
+*password*
+*.retry
+*.log
+__pycache__/
+*.pyc
+.vscode/
+.idea/
