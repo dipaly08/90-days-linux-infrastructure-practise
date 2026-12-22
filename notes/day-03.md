@@ -21,3 +21,5 @@ Platform: RHEL 9.6
  
 ## Next
 Day 4 - Linux Storage, Filesystems and LVM.
+
+**Portfolio milestone:** Day 3 completed.
