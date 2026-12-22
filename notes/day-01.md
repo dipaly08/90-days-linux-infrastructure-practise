@@ -23,3 +23,5 @@ Practical completed:
 Problems encountered:
 Solutions:
 Self-assessment: 
+
+**Portfolio milestone:** Day 1 completed.
