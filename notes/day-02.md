@@ -23,3 +23,5 @@ Python: 3.9.21
  
 ## Next
 Day 3 - Linux users, groups, permissions
+
+**Portfolio milestone:** Day 2 completed.
