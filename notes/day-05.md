@@ -500,9 +500,9 @@ After this lesson, the learner should understand:
  
 Theory documentation: Prepared.
  
-Practical exercises: Pending verification.
+Practical exercises: 
  
-GitHub publication: Pending final practical verification.
+GitHub publication: 
 
 ## Additional systemd Practical Commands
  
