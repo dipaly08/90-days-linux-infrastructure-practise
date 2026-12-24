@@ -13,3 +13,7 @@ Problems encountered:
 Solution:
 GitHub updated:
 Self-assessment:
+ 
+| Day | Topic | Status |
+|---|---|---|
+| 06 | RPM, DNF & Repository Administration | Complete |
