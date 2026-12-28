@@ -17,3 +17,4 @@ Self-assessment:
 | Day | Topic | Status |
 |---|---|---|
 | 06 | RPM, DNF & Repository Administration | Complete |
+| 07 | Linux process Management & Troubleshooting | Complete
