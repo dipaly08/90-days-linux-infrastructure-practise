@@ -46,3 +46,4 @@ vgs
 lvs
 findmnt
 swapon --show
+```
