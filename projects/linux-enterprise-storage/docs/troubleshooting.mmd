@@ -2,31 +2,31 @@ flowchart TD
     A["Storage Issue Reported"] --> B["Check System Logs"]
     B --> C["Inspect Block Devices"]
     C --> D{"Disk Visible?"}
- 
+
     D -->|No| E["Check Hardware, RAID and Controller"]
     E --> F["Review Controller and Kernel Logs"]
- 
+
     D -->|Yes| G["Check RAID Health"]
     G --> H{"RAID Healthy?"}
- 
+
     H -->|No| I["Investigate RAID Degradation"]
     I --> J["Follow Approved Recovery Procedure"]
- 
+
     H -->|Yes| K["Check Partition and LVM"]
     K --> L{"LVM Healthy?"}
- 
+
     L -->|No| M["Inspect PV, VG and LV Metadata"]
     M --> N["Plan Approved LVM Recovery"]
- 
+
     L -->|Yes| O["Check Filesystem and Mount"]
     O --> P{"Filesystem Mounted?"}
- 
+
     P -->|No| Q["Check UUID and /etc/fstab"]
     P -->|Yes| R["Check Capacity and Inodes"]
- 
+
     Q --> S["Validate Configuration"]
     R --> T["Review Application and I/O Errors"]
- 
+
     F --> U["Document Findings"]
     J --> U
     N --> U

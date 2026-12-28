@@ -1,7 +1,7 @@
 # Enterprise Linux Storage Workflow
- 
+
 ## Storage Architecture
- 
+
 ```mermaid
 flowchart TD
     A["Physical Disks"] --> B["Hardware RAID Controller"]

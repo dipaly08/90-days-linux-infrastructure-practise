@@ -1,29 +1,29 @@
 cd /root/career-90-days/projects/linux-enterprise-storage
- 
+
 cat > .gitignore <<'EOF'
 # Linux temporary files
 *.tmp
 *.swp
 *.swo
 *~
- 
+
 # Logs
 *.log
- 
+
 # Backup files
 *.bak
 *.old
 *.backup
- 
+
 # Editor and IDE settings
 .vscode/
 .idea/
- 
+
 # Python
 __pycache__/
 *.pyc
 .venv/
- 
+
 # Environment and secrets
 .env
 .env.*
@@ -32,8 +32,7 @@ __pycache__/
 *.key
 id_rsa
 id_ed25519
- 
+
 # OS files
 .DS_Store
 Thumbs.db
-
