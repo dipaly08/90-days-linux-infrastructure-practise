@@ -28,8 +28,8 @@ Self-assessment:
 | 06 | RPM, DNF & Repository Administration | Complete |
 | 07 | Linux Process Management & Troubleshooting | Complete |
 | 08 | Linux System Logs & Troubleshooting | Complete |
-| 09 | Linux Networking Administration & Troubleshooting | Pending |
-| 10 | Firewall Administration and Network Security | Pending |
+| 09 | Linux Networking Administration & Troubleshooting | Complete |
+| 10 | Firewall Administration and Network Security | Complete |
 | 11–15 | Linux Administration Advanced Topics | Pending |
 | 16–30 | Storage, Networking and Linux Security | Pending |
 | 31–45 | Bash Scripting and Python Automation | Pending |
@@ -39,10 +39,10 @@ Self-assessment:
  
 ## Current Progress
  
-Completed days: 8  
-Remaining days: 82  
-Current class: Day 09  
-Last completed class: Day 08
+Completed days: 10
+Remaining days: 80  
+Current class: Day 11  
+Last completed class: Day 10
  
 ## Daily Completion Standard
  
